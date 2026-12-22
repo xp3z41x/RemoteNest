@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="outer" x1="110" y1="110" x2="880" y2="920" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3DB9B8"/><stop offset=".45" stop-color="#1F8A8C"/><stop offset="1" stop-color="#115863"/></linearGradient>
+<linearGradient id="mid" x1="180" y1="200" x2="850" y2="830" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#C9F5F7"/><stop offset=".48" stop-color="#76D0DB"/><stop offset="1" stop-color="#4DBBC4"/></linearGradient>
+<linearGradient id="screen" x1="300" y1="300" x2="730" y2="730" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFCB7D"/><stop offset=".48" stop-color="#FFB454"/><stop offset="1" stop-color="#F2705A"/></linearGradient>
+<linearGradient id="rim" x1="90" y1="110" x2="920" y2="920" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".38" stop-color="#fff" stop-opacity=".3"/><stop offset=".68" stop-color="#7FD6E0" stop-opacity=".22"/><stop offset="1" stop-color="#C9F5F7" stop-opacity=".75"/></linearGradient>
+<linearGradient id="rimS" x1="260" y1="300" x2="760" y2="730" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#FFF0CF" stop-opacity=".35"/><stop offset="1" stop-color="#FFD9B0" stop-opacity=".85"/></linearGradient>
+<linearGradient id="beam" x1="280" y1="300" x2="560" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF6E2" stop-opacity=".5"/><stop offset="1" stop-color="#FFF0CF" stop-opacity=".13"/></linearGradient>
+<radialGradient id="core" cx="360" cy="380" r="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF0CF" stop-opacity=".42"/><stop offset="1" stop-color="#FFCB7D" stop-opacity="0"/></radialGradient>
+<filter id="b5" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="b10" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="b20" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="b34" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+<path id="o" d="M600 96A68 68 0 0 1 600 232L336 232A156 156 0 0 0 180 388L180 636A156 156 0 0 0 336 792L688 792A156 156 0 0 0 844 636L844 484A68 68 0 0 1 980 484L980 636A292 292 0 0 1 688 928L336 928A292 292 0 0 1 44 636L44 388A292 292 0 0 1 336 96Z"/>
+<path id="m" d="M504 832A62 62 0 0 1 504 708L688 708A72 72 0 0 0 760 636L760 388A72 72 0 0 0 688 316L336 316A72 72 0 0 0 264 388L264 554A62 62 0 0 1 140 554L140 388A196 196 0 0 1 336 192L688 192A196 196 0 0 1 884 388L884 636A196 196 0 0 1 688 832Z"/>
+<rect id="s" x="246" y="298" width="532" height="428" rx="92"/>
+<clipPath id="co"><use href="#o"/></clipPath>
+<clipPath id="cm"><use href="#m"/></clipPath>
+<clipPath id="cs"><use href="#s"/></clipPath>
+<clipPath id="cp"><rect id="plate" x="140" y="192" width="744" height="640" rx="196"/></clipPath>
+</defs>
+<g clip-path="url(#cp)">
+<rect x="140" y="192" width="744" height="640" rx="196" fill="#0F3440"/>
+<use href="#s" fill="#FFB454" opacity=".55" filter="url(#b34)"/>
+</g>
+<use href="#o" fill="url(#outer)"/>
+<g clip-path="url(#co)">
+<use href="#m" fill="#0B1A24" opacity=".55" filter="url(#b20)" transform="translate(6 18)"/>
+<use href="#o" fill="none" stroke="#7FD6E0" stroke-width="32" opacity=".5" filter="url(#b20)"/>
+<use href="#o" fill="none" stroke="url(#rim)" stroke-width="13"/>
+</g>
+<path d="M84 410C70 240 170 120 350 128C200 142 104 250 84 410Z" fill="#fff" opacity=".62" filter="url(#b5)"/>
+<path d="M944 640C950 790 850 888 700 894C820 864 916 780 944 640Z" fill="#7FD6E0" opacity=".36" filter="url(#b5)"/>
+<use href="#m" fill="url(#mid)"/>
+<g clip-path="url(#cm)">
+<use href="#o" fill="#1F8A8C" opacity=".7" filter="url(#b10)"/>
+<use href="#s" fill="#0F4E5A" opacity=".45" filter="url(#b20)" transform="translate(4 18)"/>
+<use href="#s" fill="none" stroke="#FFF6E8" stroke-width="22" opacity=".6" filter="url(#b10)"/>
+<use href="#m" fill="none" stroke="#fff" stroke-width="26" opacity=".5" filter="url(#b10)"/>
+<use href="#m" fill="none" stroke="url(#rim)" stroke-width="13"/>
+</g>
+<use href="#s" fill="url(#screen)"/>
+<g clip-path="url(#cs)">
+<use href="#s" fill="url(#core)"/>
+<path d="M246 298H700C640 470 480 590 246 610Z" fill="url(#beam)" filter="url(#b5)"/>
+<ellipse cx="640" cy="742" rx="190" ry="46" fill="#FFC58F" opacity=".7" filter="url(#b20)"/>
+<use href="#s" fill="none" stroke="#FFE3B0" stroke-width="28" opacity=".6" filter="url(#b10)"/>
+<use href="#s" fill="none" stroke="url(#rimS)" stroke-width="11"/>
+</g>
+</svg>

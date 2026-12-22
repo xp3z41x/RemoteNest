@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Ajouter une connexion"
+  cancel: "Annuler"
+  choose_group: "Choisir un groupe"
+  connect: "Se connecter"
+  delete: "Supprimer"
+  done: "Terminé"
+  duplicate: "Dupliquer"
+  edit: "Modifier"
+  export: "Exporter"
+  import: "Importer"
+  new: "Nouvelle connexion"
+  save: "Enregistrer"
+
+window:
+  close: "Fermer"
+  dark_theme: "Utiliser le thème sombre"
+  light_theme: "Utiliser le thème clair"
+  maximize: "Agrandir"
+  minimize: "Réduire"
+  restore: "Restaurer"
+
+list:
+  empty: "Aucune connexion"
+  home: "Accueil"
+  no_matches: "Aucun résultat"
+  search: "Rechercher"
+  search_hint: "Rechercher une connexion"
+  ungrouped: "Sans groupe"
+
+home:
+  intro: "Enregistrez un ordinateur distant une seule fois, puis ouvrez-le depuis cet écran."
+  recent: "Récentes"
+  recent_empty: "Les connexions que vous ouvrez apparaîtront ici."
+  title: "Connexions"
+  saved:
+    one: "%{count} enregistrée"
+    other: "%{count} enregistrées"
+
+field:
+  audio: "Audio"
+  display: "Affichage"
+  group: "Groupe"
+  height: "Hauteur"
+  host: "Hôte"
+  last_opened: "Dernier accès"
+  name: "Nom"
+  notes: "Notes"
+  password: "Mot de passe"
+  port: "Port"
+  share: "Partage"
+  shared: "Partage"
+  startup: "Démarrage"
+  username: "Nom d’utilisateur"
+  width: "Largeur"
+
+hint:
+  group: "Facultatif"
+  host: "Nom d’ordinateur ou adresse IP"
+  name: "Serveur de production"
+  password: "Demander lors de la connexion"
+  username: "utilisateur ou DOMAINE\\utilisateur"
+
+value:
+  copy: "%{name} (copie)"
+  never: "Jamais"
+  none: "Aucun"
+  no_username: "Aucun"
+  nothing_shared: "Rien"
+  opens_automatically: "Ouverture automatique"
+  startup_off: "Désactivé"
+  window: "Fenêtre, %{width} x %{height}"
+
+screen:
+  all_monitors: "Tous les écrans"
+  full: "Plein écran"
+  window: "Fenêtre"
+
+audio:
+  local: "Ce PC"
+  "off": "Désactivé"
+  remote: "PC distant"
+
+share:
+  clipboard: "Presse-papiers"
+  drives: "Lecteurs"
+  printers: "Imprimantes"
+
+editor:
+  edit_title: "Modifier la connexion"
+  new_title: "Nouvelle connexion"
+  open_at_start: "Ouvrir au démarrage de RemoteNest"
+
+delete:
+  confirm: "Supprimer définitivement"
+  text: "La connexion « %{name} » et son mot de passe enregistré seront supprimés. Cette action est irréversible."
+  title: "Supprimer la connexion ?"
+
+time:
+  now: "À l’instant"
+  days:
+    one: "Il y a %{count} jour"
+    other: "Il y a %{count} jours"
+  hours:
+    one: "Il y a %{count} heure"
+    other: "Il y a %{count} heures"
+  minutes:
+    one: "Il y a %{count} minute"
+    other: "Il y a %{count} minutes"
+
+settings:
+  autostart: "Lancer au démarrage de Windows"
+  autostart_note: "Lance RemoteNest et vos connexions à ouverture automatique lorsque vous ouvrez votre session."
+  cpu: "Processeur"
+  drawing: "Rendu"
+  gpu: "Carte graphique"
+  hidden_elsewhere: "Certains de ces avertissements sont déjà désactivés sur ce PC, en dehors de RemoteNest."
+  hide_warnings: "Masquer les avertissements de sécurité Windows"
+  hide_warnings_note: "Les connexions s’ouvrent sans demande de confirmation pour les appareils partagés, les éditeurs inconnus ou les serveurs non vérifiés. Ces avertissements vous aident à repérer un faux serveur ou un fichier .rdp dangereux. Les masquer a aussi un effet sur les fichiers .rdp ouverts en dehors de RemoteNest."
+  language: "Langue"
+  title: "Paramètres"
+  using: "Actuellement : %{name}"
+  waiting: "En attente de l’approbation d’un administrateur…"
+
+files:
+  connections: "Connexions (*.json)"
+  export_name: "Connexions RemoteNest"
+  importable: "Connexions (*.json, *.rdp)"
+  import_title: "Importer des connexions"
+  rdp: "Fichier Bureau à distance (*.rdp)"
+
+notice:
+  about: "%{name} : %{error}"
+  created: "Connexion créée : %{name}"
+  deleted: "Connexion supprimée : %{name}"
+  exported_one: "Connexion exportée : %{name}. Les mots de passe ne sont pas inclus."
+  opened: "Connexion ouverte : %{name}"
+  saved: "Connexion enregistrée : %{name}"
+  waiting_for_network: "En attente du réseau…"
+  already_saved:
+    one: "%{count} déjà enregistrée"
+    other: "%{count} déjà enregistrées"
+  exported:
+    one: "%{count} connexion exportée. Les mots de passe ne sont pas inclus."
+    other: "%{count} connexions exportées. Les mots de passe ne sont pas inclus."
+  imported:
+    one: "%{count} connexion importée"
+    other: "%{count} connexions importées"
+  more:
+    one: "et %{count} autre"
+    other: "et %{count} autres"
+  skipped:
+    one: "%{file} : %{count} connexion inutilisable ignorée"
+    other: "%{file} : %{count} connexions inutilisables ignorées"
+
+invalid:
+  host: "L’hôte doit être un nom d’ordinateur ou une adresse IP, sans le port."
+  no_host: "L’hôte est obligatoire."
+  no_name: "Le nom est obligatoire."
+  no_username: "Saisissez le nom d’utilisateur associé au mot de passe."
+  port: "Le port doit être compris entre 1 et 65535."
+  window: "La taille de la fenêtre doit être comprise entre 200 et 8192 pixels."
+
+import:
+  no_address: "aucune adresse d’ordinateur utilisable"
+  not_a_list: "ce n’est pas une liste de connexions exportées"
+  needs_gateway: "nécessite une passerelle Bureau à distance, ce qui n’est pas pris en charge"
+  remote_app: "ouvre uniquement une application distante, ce qui n’est pas pris en charge"
+  too_large: "le fichier est trop volumineux"
+
+error:
+  appdata: "Le dossier APPDATA n’est pas disponible."
+  approval: "Windows exige l’approbation d’un administrateur pour cette modification."
+  autostart: "Impossible de modifier le lancement au démarrage de Windows : %{error}"
+  autostart_path: "le chemin du dossier de RemoteNest est trop long pour le lancement au démarrage de Windows"
+  export: "Impossible d’exporter : %{error}"
+  open_connections: "Impossible d’ouvrir vos connexions dans %{folder}"
+  open_settings: "Impossible d’ouvrir vos paramètres dans %{folder}"
+  open_window: "Impossible d’ouvrir la fenêtre."
+  password_access: "Impossible d’accéder au mot de passe enregistré : %{error}"
+  password_provide: "Impossible de fournir le mot de passe enregistré : %{error}"
+  password_read: "Impossible de lire le mot de passe enregistré : %{error}"
+  prepare: "Impossible de préparer la connexion : %{error}"
+  save_connections: "Impossible d’enregistrer vos connexions : %{error}"
+  save_settings: "Impossible d’enregistrer vos paramètres : %{error}"
+  start_client: "Impossible de lancer Connexion Bureau à distance : %{error}"
+  warnings: "Impossible de modifier les avertissements Windows : %{error}"
+  warnings_refused: "Windows n’a pas accepté la modification de ses avertissements."

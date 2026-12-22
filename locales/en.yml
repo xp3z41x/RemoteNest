@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Add a connection"
+  cancel: "Cancel"
+  choose_group: "Choose a group"
+  connect: "Connect"
+  delete: "Delete"
+  done: "Done"
+  duplicate: "Duplicate"
+  edit: "Edit"
+  export: "Export"
+  import: "Import"
+  new: "New connection"
+  save: "Save"
+
+window:
+  close: "Close"
+  dark_theme: "Use dark theme"
+  light_theme: "Use light theme"
+  maximize: "Maximize"
+  minimize: "Minimize"
+  restore: "Restore"
+
+list:
+  empty: "No connections yet"
+  home: "Home"
+  no_matches: "No matches"
+  search: "Search"
+  search_hint: "Search connections"
+  ungrouped: "Ungrouped"
+
+home:
+  intro: "Save a remote computer once, then open it from here."
+  recent: "Recent"
+  recent_empty: "Connections you open will appear here."
+  title: "Connections"
+  saved:
+    one: "%{count} saved"
+    other: "%{count} saved"
+
+field:
+  audio: "Audio"
+  display: "Display"
+  group: "Group"
+  height: "Height"
+  host: "Host"
+  last_opened: "Last opened"
+  name: "Name"
+  notes: "Notes"
+  password: "Password"
+  port: "Port"
+  share: "Share"
+  shared: "Shared"
+  startup: "Startup"
+  username: "Username"
+  width: "Width"
+
+hint:
+  group: "Optional"
+  host: "Computer name or IP address"
+  name: "Production server"
+  password: "Ask when connecting"
+  username: "user or DOMAIN\\user"
+
+value:
+  copy: "%{name} (copy)"
+  never: "Never"
+  none: "None"
+  no_username: "None"
+  nothing_shared: "None"
+  opens_automatically: "Opens automatically"
+  startup_off: "Off"
+  window: "Window, %{width} x %{height}"
+
+screen:
+  all_monitors: "All monitors"
+  full: "Full screen"
+  window: "Window"
+
+audio:
+  local: "This PC"
+  "off": "Off"
+  remote: "Remote PC"
+
+share:
+  clipboard: "Clipboard"
+  drives: "Drives"
+  printers: "Printers"
+
+editor:
+  edit_title: "Edit connection"
+  new_title: "New connection"
+  open_at_start: "Open when RemoteNest starts"
+
+delete:
+  confirm: "Delete permanently"
+  text: "\"%{name}\" and its saved password will be removed. This cannot be undone."
+  title: "Delete connection?"
+
+time:
+  now: "Just now"
+  days:
+    one: "%{count} day ago"
+    other: "%{count} days ago"
+  hours:
+    one: "%{count} hour ago"
+    other: "%{count} hours ago"
+  minutes:
+    one: "%{count} minute ago"
+    other: "%{count} minutes ago"
+
+settings:
+  autostart: "Start with Windows"
+  autostart_note: "Opens RemoteNest and your startup connections when you sign in."
+  cpu: "Processor"
+  drawing: "Drawing"
+  gpu: "Graphics card"
+  hidden_elsewhere: "Some of these warnings are already turned off on this PC, outside RemoteNest."
+  hide_warnings: "Hide Windows security warnings"
+  hide_warnings_note: "Connects without asking about shared devices, unknown publishers or unverified servers. These warnings help you notice a fake server or a harmful .rdp file, and hiding them also affects .rdp files opened outside RemoteNest."
+  language: "Language"
+  title: "Settings"
+  using: "Using: %{name}"
+  waiting: "Waiting for administrator approval…"
+
+files:
+  connections: "Connections (*.json)"
+  export_name: "RemoteNest connections"
+  importable: "Connections (*.json, *.rdp)"
+  import_title: "Import connections"
+  rdp: "Remote Desktop file (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "Created %{name}"
+  deleted: "Deleted %{name}"
+  exported_one: "Exported %{name}. Passwords are not included."
+  opened: "Opened %{name}"
+  saved: "Saved %{name}"
+  waiting_for_network: "Waiting for the network…"
+  already_saved:
+    one: "%{count} already saved"
+    other: "%{count} already saved"
+  exported:
+    one: "Exported %{count} connection. Passwords are not included."
+    other: "Exported %{count} connections. Passwords are not included."
+  imported:
+    one: "Imported %{count} connection"
+    other: "Imported %{count} connections"
+  more:
+    one: "and %{count} more"
+    other: "and %{count} more"
+  skipped:
+    one: "%{file}: skipped %{count} connection that could not be used"
+    other: "%{file}: skipped %{count} connections that could not be used"
+
+invalid:
+  host: "Host must be a computer name or IP address, without the port."
+  no_host: "Host is required."
+  no_name: "Name is required."
+  no_username: "Enter a username to go with the password."
+  port: "Port must be between 1 and 65535."
+  window: "Window size must be between 200 and 8192 pixels."
+
+import:
+  no_address: "it has no usable computer address"
+  not_a_list: "this is not a list of exported connections"
+  needs_gateway: "it needs a Remote Desktop gateway, which is not supported"
+  remote_app: "it opens a single remote app, which is not supported"
+  too_large: "the file is too large"
+
+error:
+  appdata: "The APPDATA folder is not available."
+  approval: "Windows needs administrator approval to change this."
+  autostart: "Could not change Windows startup: %{error}"
+  autostart_path: "RemoteNest is in a folder with a path too long for Windows startup"
+  export: "Could not export: %{error}"
+  open_connections: "Could not open your connections in %{folder}"
+  open_settings: "Could not open your settings in %{folder}"
+  open_window: "Could not open the window."
+  password_access: "Could not access the saved password: %{error}"
+  password_provide: "Could not provide the saved password: %{error}"
+  password_read: "Could not read the saved password: %{error}"
+  prepare: "Could not prepare the connection: %{error}"
+  save_connections: "Could not save your connections: %{error}"
+  save_settings: "Could not save your settings: %{error}"
+  start_client: "Could not start Remote Desktop: %{error}"
+  warnings: "Could not change the Windows warnings: %{error}"
+  warnings_refused: "Windows did not accept the change to its warnings."

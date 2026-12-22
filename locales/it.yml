@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Aggiungi una connessione"
+  cancel: "Annulla"
+  choose_group: "Scegli un gruppo"
+  connect: "Connetti"
+  delete: "Elimina"
+  done: "Fine"
+  duplicate: "Duplica"
+  edit: "Modifica"
+  export: "Esporta"
+  import: "Importa"
+  new: "Nuova connessione"
+  save: "Salva"
+
+window:
+  close: "Chiudi"
+  dark_theme: "Usa il tema scuro"
+  light_theme: "Usa il tema chiaro"
+  maximize: "Ingrandisci"
+  minimize: "Riduci a icona"
+  restore: "Ripristina"
+
+list:
+  empty: "Ancora nessuna connessione"
+  home: "Home"
+  no_matches: "Nessun risultato"
+  search: "Cerca"
+  search_hint: "Cerca connessioni"
+  ungrouped: "Senza gruppo"
+
+home:
+  intro: "Salva un computer remoto una sola volta, poi aprilo da qui."
+  recent: "Recenti"
+  recent_empty: "Le connessioni che apri verranno visualizzate qui."
+  title: "Connessioni"
+  saved:
+    one: "%{count} salvata"
+    other: "%{count} salvate"
+
+field:
+  audio: "Audio"
+  display: "Schermo"
+  group: "Gruppo"
+  height: "Altezza"
+  host: "Computer"
+  last_opened: "Ultima apertura"
+  name: "Nome"
+  notes: "Note"
+  password: "Password"
+  port: "Porta"
+  share: "Condividi"
+  shared: "Condivisi"
+  startup: "Avvio"
+  username: "Nome utente"
+  width: "Larghezza"
+
+hint:
+  group: "Facoltativo"
+  host: "Nome computer o indirizzo IP"
+  name: "Server di produzione"
+  password: "Verrà richiesta alla connessione"
+  username: "utente o DOMINIO\\utente"
+
+value:
+  copy: "%{name} (copia)"
+  never: "Mai"
+  none: "Nessuno"
+  no_username: "Nessuno"
+  nothing_shared: "Niente"
+  opens_automatically: "Apertura automatica"
+  startup_off: "Disattivato"
+  window: "Finestra, %{width} x %{height}"
+
+screen:
+  all_monitors: "Tutti i monitor"
+  full: "Schermo intero"
+  window: "Finestra"
+
+audio:
+  local: "Questo PC"
+  "off": "Disattivato"
+  remote: "PC remoto"
+
+share:
+  clipboard: "Appunti"
+  drives: "Unità"
+  printers: "Stampanti"
+
+editor:
+  edit_title: "Modifica connessione"
+  new_title: "Nuova connessione"
+  open_at_start: "Apri all'avvio di RemoteNest"
+
+delete:
+  confirm: "Elimina definitivamente"
+  text: "La connessione \"%{name}\" e la relativa password salvata verranno eliminate. L'operazione non può essere annullata."
+  title: "Eliminare la connessione?"
+
+time:
+  now: "Adesso"
+  days:
+    one: "%{count} giorno fa"
+    other: "%{count} giorni fa"
+  hours:
+    one: "%{count} ora fa"
+    other: "%{count} ore fa"
+  minutes:
+    one: "%{count} minuto fa"
+    other: "%{count} minuti fa"
+
+settings:
+  autostart: "Avvia con Windows"
+  autostart_note: "Quando accedi, apre RemoteNest e le connessioni ad apertura automatica."
+  cpu: "Processore"
+  drawing: "Rendering"
+  gpu: "Scheda grafica"
+  hidden_elsewhere: "Alcuni di questi avvisi sono già disattivati in questo PC, al di fuori di RemoteNest."
+  hide_warnings: "Nascondi gli avvisi di sicurezza di Windows"
+  hide_warnings_note: "Esegue la connessione senza chiedere conferma per dispositivi condivisi, autori sconosciuti o server non verificati. Questi avvisi aiutano a riconoscere un server falso o un file .rdp dannoso. Se li nascondi, non compaiono neanche per i file .rdp aperti al di fuori di RemoteNest."
+  language: "Lingua"
+  title: "Impostazioni"
+  using: "In uso: %{name}"
+  waiting: "In attesa dell'approvazione dell'amministratore…"
+
+files:
+  connections: "Connessioni (*.json)"
+  export_name: "Connessioni RemoteNest"
+  importable: "Connessioni (*.json, *.rdp)"
+  import_title: "Importa connessioni"
+  rdp: "File di Desktop remoto (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "Connessione creata: %{name}"
+  deleted: "Connessione eliminata: %{name}"
+  exported_one: "Connessione esportata: %{name}. Le password non sono incluse."
+  opened: "Connessione aperta: %{name}"
+  saved: "Connessione salvata: %{name}"
+  waiting_for_network: "In attesa della rete…"
+  already_saved:
+    one: "%{count} già salvata"
+    other: "%{count} già salvate"
+  exported:
+    one: "%{count} connessione esportata. Le password non sono incluse."
+    other: "%{count} connessioni esportate. Le password non sono incluse."
+  imported:
+    one: "%{count} connessione importata"
+    other: "%{count} connessioni importate"
+  more:
+    one: "e %{count} altro"
+    other: "e altri %{count}"
+  skipped:
+    one: "%{file}: %{count} connessione ignorata perché non utilizzabile"
+    other: "%{file}: %{count} connessioni ignorate perché non utilizzabili"
+
+invalid:
+  host: "Specifica il nome o l'indirizzo IP del computer, senza la porta."
+  no_host: "Specifica il computer."
+  no_name: "Specifica il nome."
+  no_username: "Specifica il nome utente associato alla password."
+  port: "La porta deve essere compresa tra 1 e 65535."
+  window: "Le dimensioni della finestra devono essere comprese tra 200 e 8192 pixel."
+
+import:
+  no_address: "non contiene un indirizzo di computer utilizzabile"
+  not_a_list: "non è un elenco di connessioni esportate"
+  needs_gateway: "richiede un gateway Desktop remoto, che non è supportato"
+  remote_app: "apre una singola app remota, funzionalità non supportata"
+  too_large: "il file è troppo grande"
+
+error:
+  appdata: "La cartella APPDATA non è disponibile."
+  approval: "Per questa modifica Windows richiede l'approvazione di un amministratore."
+  autostart: "Impossibile modificare l'avvio con Windows: %{error}"
+  autostart_path: "RemoteNest si trova in una cartella con un percorso troppo lungo per l'avvio con Windows"
+  export: "Impossibile esportare: %{error}"
+  open_connections: "Impossibile aprire le connessioni in %{folder}"
+  open_settings: "Impossibile aprire le impostazioni in %{folder}"
+  open_window: "Impossibile aprire la finestra."
+  password_access: "Impossibile accedere alla password salvata: %{error}"
+  password_provide: "Impossibile fornire la password salvata: %{error}"
+  password_read: "Impossibile leggere la password salvata: %{error}"
+  prepare: "Impossibile preparare la connessione: %{error}"
+  save_connections: "Impossibile salvare le connessioni: %{error}"
+  save_settings: "Impossibile salvare le impostazioni: %{error}"
+  start_client: "Impossibile avviare Connessione Desktop remoto: %{error}"
+  warnings: "Impossibile modificare gli avvisi di Windows: %{error}"
+  warnings_refused: "Windows non ha accettato la modifica degli avvisi."

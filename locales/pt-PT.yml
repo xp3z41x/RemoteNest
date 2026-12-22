@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Adicionar uma ligação"
+  cancel: "Cancelar"
+  choose_group: "Escolher um grupo"
+  connect: "Ligar"
+  delete: "Eliminar"
+  done: "Concluído"
+  duplicate: "Duplicar"
+  edit: "Editar"
+  export: "Exportar"
+  import: "Importar"
+  new: "Nova ligação"
+  save: "Guardar"
+
+window:
+  close: "Fechar"
+  dark_theme: "Utilizar o tema escuro"
+  light_theme: "Utilizar o tema claro"
+  maximize: "Maximizar"
+  minimize: "Minimizar"
+  restore: "Restaurar"
+
+list:
+  empty: "Ainda não há ligações"
+  home: "Início"
+  no_matches: "Sem resultados"
+  search: "Procurar"
+  search_hint: "Procurar ligações"
+  ungrouped: "Sem grupo"
+
+home:
+  intro: "Guarde um computador remoto uma vez e abra-o sempre a partir daqui."
+  recent: "Recentes"
+  recent_empty: "As ligações que abrir aparecem aqui."
+  title: "Ligações"
+  saved:
+    one: "%{count} guardada"
+    other: "%{count} guardadas"
+
+field:
+  audio: "Áudio"
+  display: "Ecrã"
+  group: "Grupo"
+  height: "Altura"
+  host: "Computador"
+  last_opened: "Última abertura"
+  name: "Nome"
+  notes: "Notas"
+  password: "Palavra-passe"
+  port: "Porta"
+  share: "Partilhar"
+  shared: "Partilhado"
+  startup: "Arranque"
+  username: "Utilizador"
+  width: "Largura"
+
+hint:
+  group: "Opcional"
+  host: "Nome do computador ou endereço IP"
+  name: "Servidor de produção"
+  password: "Pedir ao ligar"
+  username: "utilizador ou DOMÍNIO\\utilizador"
+
+value:
+  copy: "%{name} (cópia)"
+  never: "Nunca"
+  none: "Nenhum"
+  no_username: "Nenhum"
+  nothing_shared: "Nada"
+  opens_automatically: "Abre automaticamente"
+  startup_off: "Desativado"
+  window: "Janela, %{width} x %{height}"
+
+screen:
+  all_monitors: "Todos os ecrãs"
+  full: "Ecrã inteiro"
+  window: "Janela"
+
+audio:
+  local: "Este PC"
+  "off": "Desativado"
+  remote: "PC remoto"
+
+share:
+  clipboard: "Área de transferência"
+  drives: "Unidades"
+  printers: "Impressoras"
+
+editor:
+  edit_title: "Editar ligação"
+  new_title: "Nova ligação"
+  open_at_start: "Abrir ao iniciar o RemoteNest"
+
+delete:
+  confirm: "Eliminar permanentemente"
+  text: "A ligação \"%{name}\" e a respetiva palavra-passe guardada serão eliminadas. Não é possível anular esta ação."
+  title: "Eliminar a ligação?"
+
+time:
+  now: "Agora mesmo"
+  days:
+    one: "Há %{count} dia"
+    other: "Há %{count} dias"
+  hours:
+    one: "Há %{count} hora"
+    other: "Há %{count} horas"
+  minutes:
+    one: "Há %{count} minuto"
+    other: "Há %{count} minutos"
+
+settings:
+  autostart: "Iniciar com o Windows"
+  autostart_note: "Abre o RemoteNest e as ligações de arranque quando inicia sessão."
+  cpu: "Processador"
+  drawing: "Gráficos"
+  gpu: "Placa gráfica"
+  hidden_elsewhere: "Alguns destes avisos já estão desativados neste PC, fora do RemoteNest."
+  hide_warnings: "Ocultar avisos de segurança do Windows"
+  hide_warnings_note: "Estabelece as ligações sem perguntar sobre dispositivos partilhados, fabricantes desconhecidos ou servidores não verificados. Estes avisos ajudam a detetar um servidor falso ou um ficheiro .rdp perigoso, e ocultá-los também afeta os ficheiros .rdp abertos fora do RemoteNest."
+  language: "Idioma"
+  title: "Definições"
+  using: "Em utilização: %{name}"
+  waiting: "A aguardar a aprovação do administrador…"
+
+files:
+  connections: "Ligações (*.json)"
+  export_name: "Ligações do RemoteNest"
+  importable: "Ligações (*.json, *.rdp)"
+  import_title: "Importar ligações"
+  rdp: "Ficheiro de Ambiente de Trabalho Remoto (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "Ligação criada: %{name}"
+  deleted: "Ligação eliminada: %{name}"
+  exported_one: "Ligação exportada: %{name}. As palavras-passe não são incluídas."
+  opened: "Ligação aberta: %{name}"
+  saved: "Ligação guardada: %{name}"
+  waiting_for_network: "A aguardar a rede…"
+  already_saved:
+    one: "%{count} já estava guardada"
+    other: "%{count} já estavam guardadas"
+  exported:
+    one: "%{count} ligação exportada. As palavras-passe não são incluídas."
+    other: "%{count} ligações exportadas. As palavras-passe não são incluídas."
+  imported:
+    one: "%{count} ligação importada"
+    other: "%{count} ligações importadas"
+  more:
+    one: "e mais %{count}"
+    other: "e mais %{count}"
+  skipped:
+    one: "%{file}: %{count} ligação ignorada por não poder ser utilizada"
+    other: "%{file}: %{count} ligações ignoradas por não poderem ser utilizadas"
+
+invalid:
+  host: "Indique o nome ou o endereço IP do computador, sem a porta."
+  no_host: "Indique o computador."
+  no_name: "Indique um nome."
+  no_username: "Indique o utilizador a que pertence a palavra-passe."
+  port: "A porta tem de estar entre 1 e 65535."
+  window: "A largura e a altura da janela têm de estar entre 200 e 8192 píxeis."
+
+import:
+  no_address: "não tem um endereço de computador utilizável"
+  not_a_list: "não é uma lista de ligações exportadas"
+  needs_gateway: "requer um Gateway de Ambiente de Trabalho Remoto, o que não é suportado"
+  remote_app: "abre apenas uma aplicação remota, o que não é suportado"
+  too_large: "o ficheiro é demasiado grande"
+
+error:
+  appdata: "A pasta APPDATA não está disponível."
+  approval: "O Windows requer a aprovação de um administrador para fazer esta alteração."
+  autostart: "Não foi possível alterar o arranque com o Windows: %{error}"
+  autostart_path: "O caminho da pasta do RemoteNest é demasiado longo para o arranque com o Windows"
+  export: "Não foi possível exportar: %{error}"
+  open_connections: "Não foi possível abrir as suas ligações em %{folder}"
+  open_settings: "Não foi possível abrir as suas definições em %{folder}"
+  open_window: "Não foi possível abrir a janela."
+  password_access: "Não foi possível aceder à palavra-passe guardada: %{error}"
+  password_provide: "Não foi possível fornecer a palavra-passe guardada: %{error}"
+  password_read: "Não foi possível ler a palavra-passe guardada: %{error}"
+  prepare: "Não foi possível preparar a ligação: %{error}"
+  save_connections: "Não foi possível guardar as suas ligações: %{error}"
+  save_settings: "Não foi possível guardar as suas definições: %{error}"
+  start_client: "Não foi possível iniciar a Ligação ao Ambiente de Trabalho Remoto: %{error}"
+  warnings: "Não foi possível alterar os avisos do Windows: %{error}"
+  warnings_refused: "O Windows não aceitou a alteração dos avisos."

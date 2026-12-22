@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Agregar una conexión"
+  cancel: "Cancelar"
+  choose_group: "Elegir un grupo"
+  connect: "Conectar"
+  delete: "Eliminar"
+  done: "Listo"
+  duplicate: "Duplicar"
+  edit: "Editar"
+  export: "Exportar"
+  import: "Importar"
+  new: "Nueva conexión"
+  save: "Guardar"
+
+window:
+  close: "Cerrar"
+  dark_theme: "Usar tema oscuro"
+  light_theme: "Usar tema claro"
+  maximize: "Maximizar"
+  minimize: "Minimizar"
+  restore: "Restaurar"
+
+list:
+  empty: "Aún no hay conexiones"
+  home: "Inicio"
+  no_matches: "Sin resultados"
+  search: "Buscar"
+  search_hint: "Buscar conexiones"
+  ungrouped: "Sin grupo"
+
+home:
+  intro: "Guarde un equipo remoto una vez y ábralo desde aquí."
+  recent: "Recientes"
+  recent_empty: "Las conexiones que abra aparecerán aquí."
+  title: "Conexiones"
+  saved:
+    one: "%{count} guardada"
+    other: "%{count} guardadas"
+
+field:
+  audio: "Audio"
+  display: "Pantalla"
+  group: "Grupo"
+  height: "Alto"
+  host: "Equipo"
+  last_opened: "Última apertura"
+  name: "Nombre"
+  notes: "Notas"
+  password: "Contraseña"
+  port: "Puerto"
+  share: "Compartir"
+  shared: "Compartido"
+  startup: "Al iniciar"
+  username: "Usuario"
+  width: "Ancho"
+
+hint:
+  group: "Opcional"
+  host: "Nombre del equipo o dirección IP"
+  name: "Servidor de producción"
+  password: "Se pedirá al conectar"
+  username: "usuario o DOMINIO\\usuario"
+
+value:
+  copy: "%{name} (copia)"
+  never: "Nunca"
+  none: "Ninguno"
+  no_username: "Ninguno"
+  nothing_shared: "Nada"
+  opens_automatically: "Se abre automáticamente"
+  startup_off: "No se abre"
+  window: "Ventana, %{width} x %{height}"
+
+screen:
+  all_monitors: "Todos los monitores"
+  full: "Pantalla completa"
+  window: "Ventana"
+
+audio:
+  local: "Este equipo"
+  "off": "Desactivado"
+  remote: "Equipo remoto"
+
+share:
+  clipboard: "Portapapeles"
+  drives: "Unidades"
+  printers: "Impresoras"
+
+editor:
+  edit_title: "Editar conexión"
+  new_title: "Nueva conexión"
+  open_at_start: "Abrir al iniciar RemoteNest"
+
+delete:
+  confirm: "Eliminar permanentemente"
+  text: "Se eliminarán \"%{name}\" y su contraseña guardada. Esta acción no se puede deshacer."
+  title: "¿Eliminar la conexión?"
+
+time:
+  now: "Ahora mismo"
+  days:
+    one: "Hace %{count} día"
+    other: "Hace %{count} días"
+  hours:
+    one: "Hace %{count} hora"
+    other: "Hace %{count} horas"
+  minutes:
+    one: "Hace %{count} minuto"
+    other: "Hace %{count} minutos"
+
+settings:
+  autostart: "Iniciar con Windows"
+  autostart_note: "Abre RemoteNest y las conexiones automáticas al iniciar sesión."
+  cpu: "Procesador"
+  drawing: "Gráficos"
+  gpu: "Tarjeta gráfica"
+  hidden_elsewhere: "Algunas de estas advertencias ya están desactivadas en este equipo, fuera de RemoteNest."
+  hide_warnings: "Ocultar advertencias de seguridad de Windows"
+  hide_warnings_note: "Se conecta sin preguntar por dispositivos compartidos, editores desconocidos o servidores no comprobados. Estas advertencias ayudan a detectar un servidor falso o un archivo .rdp dañino, y ocultarlas también afecta a los archivos .rdp que se abren fuera de RemoteNest."
+  language: "Idioma"
+  title: "Configuración"
+  using: "En uso: %{name}"
+  waiting: "Esperando la aprobación del administrador…"
+
+files:
+  connections: "Conexiones (*.json)"
+  export_name: "Conexiones de RemoteNest"
+  importable: "Conexiones (*.json, *.rdp)"
+  import_title: "Importar conexiones"
+  rdp: "Archivo de Escritorio remoto (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "Conexión creada: %{name}"
+  deleted: "Conexión eliminada: %{name}"
+  exported_one: "Conexión exportada: %{name}. Las contraseñas no se incluyen."
+  opened: "Conexión abierta: %{name}"
+  saved: "Conexión guardada: %{name}"
+  waiting_for_network: "Esperando la red…"
+  already_saved:
+    one: "%{count} ya estaba guardada"
+    other: "%{count} ya estaban guardadas"
+  exported:
+    one: "%{count} conexión exportada. Las contraseñas no se incluyen."
+    other: "%{count} conexiones exportadas. Las contraseñas no se incluyen."
+  imported:
+    one: "%{count} conexión importada"
+    other: "%{count} conexiones importadas"
+  more:
+    one: "y %{count} más"
+    other: "y %{count} más"
+  skipped:
+    one: "%{file}: se omitió %{count} conexión que no se pudo usar"
+    other: "%{file}: se omitieron %{count} conexiones que no se pudieron usar"
+
+invalid:
+  host: "El equipo debe ser un nombre o una dirección IP, sin el puerto."
+  no_host: "El equipo es obligatorio."
+  no_name: "El nombre es obligatorio."
+  no_username: "Escriba el usuario al que corresponde la contraseña."
+  port: "El puerto debe estar entre 1 y 65535."
+  window: "El tamaño de la ventana debe estar entre 200 y 8192 píxeles."
+
+import:
+  no_address: "no contiene una dirección de equipo válida"
+  not_a_list: "no es una lista de conexiones exportadas"
+  needs_gateway: "necesita una puerta de enlace de Escritorio remoto, lo que no se admite"
+  remote_app: "abre una sola aplicación remota, lo que no se admite"
+  too_large: "el archivo es demasiado grande"
+
+error:
+  appdata: "La carpeta APPDATA no está disponible."
+  approval: "Windows necesita la aprobación de un administrador para cambiar esto."
+  autostart: "No se pudo cambiar el inicio con Windows: %{error}"
+  autostart_path: "La ruta de la carpeta de RemoteNest es demasiado larga para el inicio con Windows"
+  export: "No se pudo exportar: %{error}"
+  open_connections: "No se pudieron abrir las conexiones en %{folder}"
+  open_settings: "No se pudo abrir la configuración en %{folder}"
+  open_window: "No se pudo abrir la ventana."
+  password_access: "No se pudo acceder a la contraseña guardada: %{error}"
+  password_provide: "No se pudo proporcionar la contraseña guardada: %{error}"
+  password_read: "No se pudo leer la contraseña guardada: %{error}"
+  prepare: "No se pudo preparar la conexión: %{error}"
+  save_connections: "No se pudieron guardar las conexiones: %{error}"
+  save_settings: "No se pudo guardar la configuración: %{error}"
+  start_client: "No se pudo iniciar Escritorio remoto: %{error}"
+  warnings: "No se pudieron cambiar las advertencias de Windows: %{error}"
+  warnings_refused: "Windows no aceptó el cambio de las advertencias."

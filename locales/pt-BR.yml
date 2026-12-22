@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Adicionar uma conexão"
+  cancel: "Cancelar"
+  choose_group: "Escolher um grupo"
+  connect: "Conectar"
+  delete: "Excluir"
+  done: "Concluído"
+  duplicate: "Duplicar"
+  edit: "Editar"
+  export: "Exportar"
+  import: "Importar"
+  new: "Nova conexão"
+  save: "Salvar"
+
+window:
+  close: "Fechar"
+  dark_theme: "Usar tema escuro"
+  light_theme: "Usar tema claro"
+  maximize: "Maximizar"
+  minimize: "Minimizar"
+  restore: "Restaurar"
+
+list:
+  empty: "Nenhuma conexão ainda"
+  home: "Início"
+  no_matches: "Nenhum resultado"
+  search: "Pesquisar"
+  search_hint: "Pesquisar conexões"
+  ungrouped: "Sem grupo"
+
+home:
+  intro: "Salve um computador remoto uma vez e depois conecte-se a ele por aqui."
+  recent: "Recentes"
+  recent_empty: "As conexões que você abrir aparecerão aqui."
+  title: "Conexões"
+  saved:
+    one: "%{count} salva"
+    other: "%{count} salvas"
+
+field:
+  audio: "Áudio"
+  display: "Exibição"
+  group: "Grupo"
+  height: "Altura"
+  host: "Computador"
+  last_opened: "Último acesso"
+  name: "Nome"
+  notes: "Observações"
+  password: "Senha"
+  port: "Porta"
+  share: "Compartilhar"
+  shared: "Compartilhado"
+  startup: "Inicialização"
+  username: "Usuário"
+  width: "Largura"
+
+hint:
+  group: "Opcional"
+  host: "Nome do computador ou endereço IP"
+  name: "Servidor de produção"
+  password: "Solicitar ao conectar"
+  username: "usuário ou DOMÍNIO\\usuário"
+
+value:
+  copy: "%{name} (cópia)"
+  never: "Nunca"
+  none: "Nenhum"
+  no_username: "Nenhum"
+  nothing_shared: "Nada"
+  opens_automatically: "Abre automaticamente"
+  startup_off: "Desativada"
+  window: "Janela, %{width} x %{height}"
+
+screen:
+  all_monitors: "Todos os monitores"
+  full: "Tela inteira"
+  window: "Janela"
+
+audio:
+  local: "Este PC"
+  "off": "Desativado"
+  remote: "PC remoto"
+
+share:
+  clipboard: "Área de transferência"
+  drives: "Unidades"
+  printers: "Impressoras"
+
+editor:
+  edit_title: "Editar conexão"
+  new_title: "Nova conexão"
+  open_at_start: "Abrir quando o RemoteNest iniciar"
+
+delete:
+  confirm: "Excluir permanentemente"
+  text: "A conexão \"%{name}\" e a senha salva serão excluídas. Esta ação não pode ser desfeita."
+  title: "Excluir conexão?"
+
+time:
+  now: "Agora mesmo"
+  days:
+    one: "Há %{count} dia"
+    other: "Há %{count} dias"
+  hours:
+    one: "Há %{count} hora"
+    other: "Há %{count} horas"
+  minutes:
+    one: "Há %{count} minuto"
+    other: "Há %{count} minutos"
+
+settings:
+  autostart: "Iniciar com o Windows"
+  autostart_note: "Abre o RemoteNest e suas conexões de inicialização quando você entra no Windows."
+  cpu: "Processador"
+  drawing: "Renderização"
+  gpu: "Placa de vídeo"
+  hidden_elsewhere: "Alguns desses avisos já estão desativados neste PC, fora do RemoteNest."
+  hide_warnings: "Ocultar avisos de segurança do Windows"
+  hide_warnings_note: "Conecta sem perguntar sobre dispositivos compartilhados, fornecedores desconhecidos ou servidores não verificados. Esses avisos ajudam você a perceber um servidor falso ou um arquivo .rdp perigoso, e ocultá-los também afeta os arquivos .rdp abertos fora do RemoteNest."
+  language: "Idioma"
+  title: "Configurações"
+  using: "Em uso: %{name}"
+  waiting: "Aguardando aprovação do administrador…"
+
+files:
+  connections: "Conexões (*.json)"
+  export_name: "Conexões do RemoteNest"
+  importable: "Conexões (*.json, *.rdp)"
+  import_title: "Importar conexões"
+  rdp: "Arquivo de Área de Trabalho Remota (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "Conexão criada: %{name}"
+  deleted: "Conexão excluída: %{name}"
+  exported_one: "Conexão exportada: %{name}. As senhas não são incluídas."
+  opened: "Conexão aberta: %{name}"
+  saved: "Conexão salva: %{name}"
+  waiting_for_network: "Aguardando a rede…"
+  already_saved:
+    one: "%{count} já estava salva"
+    other: "%{count} já estavam salvas"
+  exported:
+    one: "%{count} conexão exportada. As senhas não são incluídas."
+    other: "%{count} conexões exportadas. As senhas não são incluídas."
+  imported:
+    one: "%{count} conexão importada"
+    other: "%{count} conexões importadas"
+  more:
+    one: "e mais %{count}"
+    other: "e mais %{count}"
+  skipped:
+    one: "%{file}: %{count} conexão ignorada porque não pôde ser usada"
+    other: "%{file}: %{count} conexões ignoradas porque não puderam ser usadas"
+
+invalid:
+  host: "Informe o nome ou o endereço IP do computador, sem a porta."
+  no_host: "Informe o computador."
+  no_name: "Informe o nome."
+  no_username: "Informe o usuário correspondente à senha."
+  port: "A porta deve estar entre 1 e 65535."
+  window: "O tamanho da janela deve estar entre 200 e 8192 pixels."
+
+import:
+  no_address: "não contém um endereço de computador válido"
+  not_a_list: "não é uma lista de conexões exportadas"
+  needs_gateway: "requer um Gateway de Área de Trabalho Remota, recurso sem suporte"
+  remote_app: "abre apenas um aplicativo remoto, recurso sem suporte"
+  too_large: "o arquivo é muito grande"
+
+error:
+  appdata: "A pasta APPDATA não está disponível."
+  approval: "O Windows precisa da aprovação do administrador para alterar isso."
+  autostart: "Não foi possível alterar a inicialização com o Windows: %{error}"
+  autostart_path: "O caminho da pasta do RemoteNest é longo demais para iniciar com o Windows"
+  export: "Não foi possível exportar: %{error}"
+  open_connections: "Não foi possível abrir suas conexões em %{folder}"
+  open_settings: "Não foi possível abrir suas configurações em %{folder}"
+  open_window: "Não foi possível abrir a janela."
+  password_access: "Não foi possível acessar a senha salva: %{error}"
+  password_provide: "Não foi possível fornecer a senha salva: %{error}"
+  password_read: "Não foi possível ler a senha salva: %{error}"
+  prepare: "Não foi possível preparar a conexão: %{error}"
+  save_connections: "Não foi possível salvar suas conexões: %{error}"
+  save_settings: "Não foi possível salvar suas configurações: %{error}"
+  start_client: "Não foi possível iniciar a Área de Trabalho Remota: %{error}"
+  warnings: "Não foi possível alterar os avisos do Windows: %{error}"
+  warnings_refused: "O Windows não aceitou a alteração dos avisos."

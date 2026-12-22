@@ -1,0 +1,190 @@
+_version: 1
+
+action:
+  add: "Verbindung hinzufügen"
+  cancel: "Abbrechen"
+  choose_group: "Gruppe auswählen"
+  connect: "Verbinden"
+  delete: "Löschen"
+  done: "Fertig"
+  duplicate: "Duplizieren"
+  edit: "Bearbeiten"
+  export: "Exportieren"
+  import: "Importieren"
+  new: "Neue Verbindung"
+  save: "Speichern"
+
+window:
+  close: "Schließen"
+  dark_theme: "Dunkles Design verwenden"
+  light_theme: "Helles Design verwenden"
+  maximize: "Maximieren"
+  minimize: "Minimieren"
+  restore: "Verkleinern"
+
+list:
+  empty: "Noch keine Verbindungen"
+  home: "Startseite"
+  no_matches: "Keine Treffer"
+  search: "Suchen"
+  search_hint: "Verbindungen suchen"
+  ungrouped: "Ohne Gruppe"
+
+home:
+  intro: "Speichern Sie einen Remotecomputer einmal, und öffnen Sie ihn danach direkt hier."
+  recent: "Zuletzt geöffnet"
+  recent_empty: "Hier erscheinen die Verbindungen, die Sie öffnen."
+  title: "Verbindungen"
+  saved:
+    one: "%{count} gespeichert"
+    other: "%{count} gespeichert"
+
+field:
+  audio: "Audio"
+  display: "Anzeige"
+  group: "Gruppe"
+  height: "Höhe"
+  host: "Computer"
+  last_opened: "Zuletzt geöffnet"
+  name: "Name"
+  notes: "Notizen"
+  password: "Kennwort"
+  port: "Port"
+  share: "Freigeben"
+  shared: "Freigegeben"
+  startup: "Autostart"
+  username: "Benutzername"
+  width: "Breite"
+
+hint:
+  group: "Optional"
+  host: "Computername oder IP-Adresse"
+  name: "Produktionsserver"
+  password: "Beim Verbinden abfragen"
+  username: "Benutzer oder DOMÄNE\\Benutzer"
+
+value:
+  copy: "%{name} (Kopie)"
+  never: "Nie"
+  none: "Keine"
+  no_username: "Keiner"
+  nothing_shared: "Nichts"
+  opens_automatically: "Wird automatisch geöffnet"
+  startup_off: "Aus"
+  window: "Fenster, %{width} x %{height}"
+
+screen:
+  all_monitors: "Alle Monitore"
+  full: "Vollbild"
+  window: "Fenster"
+
+audio:
+  local: "Dieser Computer"
+  "off": "Aus"
+  remote: "Remotecomputer"
+
+share:
+  clipboard: "Zwischenablage"
+  drives: "Laufwerke"
+  printers: "Drucker"
+
+editor:
+  edit_title: "Verbindung bearbeiten"
+  new_title: "Neue Verbindung"
+  open_at_start: "Beim Start von RemoteNest öffnen"
+
+delete:
+  confirm: "Endgültig löschen"
+  text: "„%{name}“ und das gespeicherte Kennwort werden entfernt. Dies kann nicht rückgängig gemacht werden."
+  title: "Verbindung löschen?"
+
+time:
+  now: "Gerade eben"
+  days:
+    one: "Vor %{count} Tag"
+    other: "Vor %{count} Tagen"
+  hours:
+    one: "Vor %{count} Stunde"
+    other: "Vor %{count} Stunden"
+  minutes:
+    one: "Vor %{count} Minute"
+    other: "Vor %{count} Minuten"
+
+settings:
+  autostart: "Mit Windows starten"
+  autostart_note: "Öffnet RemoteNest und Ihre Autostart-Verbindungen, wenn Sie sich anmelden."
+  cpu: "Prozessor"
+  drawing: "Grafikausgabe"
+  gpu: "Grafikkarte"
+  hidden_elsewhere: "Einige dieser Warnungen wurden auf diesem Computer bereits außerhalb von RemoteNest deaktiviert."
+  hide_warnings: "Windows-Sicherheitswarnungen ausblenden"
+  hide_warnings_note: "Stellt Verbindungen her, ohne bei freigegebenen Geräten, unbekannten Herausgebern oder nicht überprüften Servern nachzufragen. Diese Warnungen helfen Ihnen, einen gefälschten Server oder eine schädliche .rdp-Datei zu erkennen. Das Ausblenden gilt auch für .rdp-Dateien, die außerhalb von RemoteNest geöffnet werden."
+  language: "Sprache"
+  title: "Einstellungen"
+  using: "Verwendet: %{name}"
+  waiting: "Warten auf Zustimmung eines Administrators…"
+
+files:
+  connections: "Verbindungen (*.json)"
+  export_name: "RemoteNest-Verbindungen"
+  importable: "Verbindungen (*.json, *.rdp)"
+  import_title: "Verbindungen importieren"
+  rdp: "Remotedesktopdatei (*.rdp)"
+
+notice:
+  about: "%{name}: %{error}"
+  created: "„%{name}“ erstellt"
+  deleted: "„%{name}“ gelöscht"
+  exported_one: "„%{name}“ exportiert. Kennwörter sind nicht enthalten."
+  opened: "„%{name}“ geöffnet"
+  saved: "„%{name}“ gespeichert"
+  waiting_for_network: "Warten auf das Netzwerk…"
+  already_saved:
+    one: "%{count} bereits vorhanden"
+    other: "%{count} bereits vorhanden"
+  exported:
+    one: "%{count} Verbindung exportiert. Kennwörter sind nicht enthalten."
+    other: "%{count} Verbindungen exportiert. Kennwörter sind nicht enthalten."
+  imported:
+    one: "%{count} Verbindung importiert"
+    other: "%{count} Verbindungen importiert"
+  more:
+    one: "und %{count} weitere Meldung"
+    other: "und %{count} weitere Meldungen"
+  skipped:
+    one: "%{file}: %{count} nicht verwendbare Verbindung übersprungen"
+    other: "%{file}: %{count} nicht verwendbare Verbindungen übersprungen"
+
+invalid:
+  host: "Geben Sie einen Computernamen oder eine IP-Adresse ohne Port ein."
+  no_host: "Geben Sie einen Computer ein."
+  no_name: "Geben Sie einen Namen ein."
+  no_username: "Geben Sie zum Kennwort auch einen Benutzernamen ein."
+  port: "Der Port muss zwischen 1 und 65535 liegen."
+  window: "Breite und Höhe des Fensters müssen zwischen 200 und 8192 Pixeln liegen."
+
+import:
+  no_address: "enthält keine gültige Computeradresse"
+  not_a_list: "ist keine Liste exportierter Verbindungen"
+  needs_gateway: "erfordert ein Remotedesktopgateway, das nicht unterstützt wird"
+  remote_app: "öffnet nur eine einzelne Remote-App, was nicht unterstützt wird"
+  too_large: "ist zu groß"
+
+error:
+  appdata: "Der Ordner APPDATA ist nicht verfügbar."
+  approval: "Für diese Änderung ist die Zustimmung eines Administrators erforderlich."
+  autostart: "Der Windows-Autostart konnte nicht geändert werden: %{error}"
+  autostart_path: "Der Pfad des RemoteNest-Ordners ist zu lang für den Windows-Autostart"
+  export: "Der Export ist fehlgeschlagen: %{error}"
+  open_connections: "Ihre Verbindungen in %{folder} konnten nicht geöffnet werden"
+  open_settings: "Ihre Einstellungen in %{folder} konnten nicht geöffnet werden"
+  open_window: "Das Fenster konnte nicht geöffnet werden."
+  password_access: "Auf das gespeicherte Kennwort konnte nicht zugegriffen werden: %{error}"
+  password_provide: "Das gespeicherte Kennwort konnte nicht übergeben werden: %{error}"
+  password_read: "Das gespeicherte Kennwort konnte nicht gelesen werden: %{error}"
+  prepare: "Die Verbindung konnte nicht vorbereitet werden: %{error}"
+  save_connections: "Ihre Verbindungen konnten nicht gespeichert werden: %{error}"
+  save_settings: "Ihre Einstellungen konnten nicht gespeichert werden: %{error}"
+  start_client: "Die Remotedesktopverbindung konnte nicht gestartet werden: %{error}"
+  warnings: "Die Windows-Warnungen konnten nicht geändert werden: %{error}"
+  warnings_refused: "Windows hat die Änderung an den Warnungen nicht übernommen."
